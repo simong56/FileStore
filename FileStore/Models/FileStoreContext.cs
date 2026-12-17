@@ -6,21 +6,26 @@ namespace FileStore.Models;
 
 public partial class FileStoreContext : DbContext
 {
+    public FileStoreContext()
+    {
+    }
+
     public FileStoreContext(DbContextOptions<FileStoreContext> options)
         : base(options)
     {
     }
 
     public virtual DbSet<File> Files { get; set; }
-    
+
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         modelBuilder.Entity<File>(entity =>
         {
-            entity
-                .HasNoKey()
-                .ToTable("files");
+            entity.HasKey(e => e.Id).HasName("PRIMARY");
 
+            entity.ToTable("files");
+
+            entity.Property(e => e.Id).HasColumnName("id");
             entity.Property(e => e.ContentType)
                 .HasColumnType("text")
                 .HasColumnName("contentType");
@@ -28,7 +33,6 @@ public partial class FileStoreContext : DbContext
             entity.Property(e => e.FileName)
                 .HasColumnType("text")
                 .HasColumnName("fileName");
-            entity.Property(e => e.Id).HasColumnName("id");
             entity.Property(e => e.RegTime)
                 .HasColumnType("timestamp")
                 .HasColumnName("regTime");

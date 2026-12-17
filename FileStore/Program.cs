@@ -1,4 +1,6 @@
 using FileStore.Models;
+using FileStore.Services;
+using FileStore.Services.Interfaces;
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 
@@ -10,12 +12,19 @@ public class Program
     {
         var builder = WebApplication.CreateBuilder(args);
 
+        var connectionString = builder.Configuration.GetConnectionString("Mysql")
+            ?? throw new InvalidOperationException("Connection string 'Mysql' not found.");
+
         builder.Services.AddDbContext<FileStoreContext>(options =>
         {
-            options.UseMySQL(builder.Configuration.GetConnectionString("Mysql"));
+            options.UseMySQL(connectionString);
         });
 
+        builder.Services.AddScoped<MemoryStream>();
+        builder.Services.AddScoped<IStore, Store>();
+
         // Add services to the container.
+        builder.Services.AddControllers();
         builder.Services.AddAuthorization();
 
         // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
