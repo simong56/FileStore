@@ -68,9 +68,9 @@
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Snowman%20without%20snow.png" width="36" alt="Hóember" />
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Animals%20and%20Nature/Snowman.webp" width="42" alt="Hóember" />
   &nbsp;🔴🟢🟡🔵🔴🟢🟡🔵🔴🟢🟡🔵🔴🟢🟡🔵🔴🟢🟡🔵🔴🟢🟡🔵&nbsp;
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Snowman%20without%20snow.png" width="36" alt="Hóember" />
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Animals%20and%20Nature/Snowman.webp" width="42" alt="Hóember" />
 </div>
 
 ---
@@ -118,8 +118,7 @@
 <table align="center">
   <tr>
     <td align="center" width="50%">
-
-```text
+<pre>
               ⭐
              /  \
             / ❄️ \
@@ -136,10 +135,8 @@
              ||||
      🎁  [ Bejgli ]   🎁
    🎁 [ Téli Szünet! ] 🎁
-```
-
-<sub><i>🌟 Kívánságokkal és ünnepi hangulattal díszítve! 🌟</i></sub>
-
+</pre>
+      <sub><i>🌟 Kívánságokkal és ünnepi hangulattal díszítve! 🌟</i></sub>
     </td>
     <td width="50%" align="center">
       <img src="https://media.giphy.com/media/1lCajOBSGwl0U1sDQP/giphy.gif" width="290" alt="Ünnepi Karácsonyi GIF" />
