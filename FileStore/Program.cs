@@ -12,7 +12,7 @@ public class Program
 
         builder.Services.AddDbContext<FileStoreContext>(options =>
         {
-            options.UseMySQL(builder.Configuration.GetConnectionString("Mysql"))
+            options.UseMySQL(builder.Configuration.GetConnectionString("Mysql"));
         });
 
         // Add services to the container.
